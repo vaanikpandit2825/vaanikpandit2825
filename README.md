@@ -13,6 +13,11 @@
 <!-- ABOUT ME -->
 <!-- FEATURED PROJECTS -->
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=vaanikpandit2825&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=vaanikpandit2825&mode=dark&v=2026-11-11" width="100%" alt="Vaanik Pandit · Computer Science at SRM IST · DSA in C++ · Java · Kotlin · PHP · Flutter" />
+</picture>
+
 <h2>🚀 Featured Projects</h2>
 
 <a href="https://github.com/vaanikpandit2825/ExpenseTracker">
@@ -41,12 +46,6 @@
   </picture>
 </a>
 
-
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=vaanikpandit2825&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-about?username=vaanikpandit2825&mode=dark&v=2026-11-11" width="100%" alt="Vaanik Pandit · Computer Science at SRM IST · DSA in C++ · Java · Kotlin · PHP · Flutter" />
-</picture>
 
 <h2>👋 Hey, I'm Vaanik Pandit</h2>
 
