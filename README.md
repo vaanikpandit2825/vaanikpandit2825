@@ -11,31 +11,6 @@
 <sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
 <!-- ABOUT ME -->
-
-<h2>👋 Hey, I'm Vaanik Pandit</h2>
-
-<p>
-Computer Science undergraduate at SRM Institute of Science and Technology, passionate about software development, problem-solving, artificial intelligence and data analytics.
-</p>
-
-<p>
-I enjoy building practical applications, exploring different technologies and solving Data Structures and Algorithms problems using C++.
-</p>
-
-- 🎓 B.Tech in Computer Science | SRM IST
-- 📚 CGPA: 9.33
-- 🧩 Practising Data Structures and Algorithms in C++
-- 📱 Android and cross-platform application development
-- 💻 Exploring full-stack development using Java, PHP and JavaScript
-- 🤖 Interested in artificial intelligence and automation
-- 📊 Exploring data analytics and real-time data processing
-- 🚀 Open to internship opportunities and collaborations
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=vaanikpandit2825&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-about?username=vaanikpandit2825&mode=dark&v=2026-11-11" width="100%" alt="Vaanik Pandit · Computer Science at SRM IST · DSA in C++ · Java · Kotlin · PHP · Flutter" />
-</picture>
-
 <!-- FEATURED PROJECTS -->
 
 <h2>🚀 Featured Projects</h2>
@@ -65,6 +40,32 @@ I enjoy building practical applications, exploring different technologies and so
     <img src="https://www.gitskins.com/api/section/pet-card?username=vaanikpandit2825&i=3&r=PlaceX&mode=dark&v=2026-11-11" width="49%" alt="PlaceX — PHP-based campus recruitment and application tracking platform" />
   </picture>
 </a>
+
+
+<h2>👋 Hey, I'm Vaanik Pandit</h2>
+
+<p>
+Computer Science undergraduate at SRM Institute of Science and Technology, passionate about software development, problem-solving, artificial intelligence and data analytics.
+</p>
+
+<p>
+I enjoy building practical applications, exploring different technologies and solving Data Structures and Algorithms problems using C++.
+</p>
+
+- 🎓 B.Tech in Computer Science | SRM IST
+- 📚 CGPA: 9.33
+- 🧩 Practising Data Structures and Algorithms in C++
+- 📱 Android and cross-platform application development
+- 💻 Exploring full-stack development using Java, PHP and JavaScript
+- 🤖 Interested in artificial intelligence and automation
+- 📊 Exploring data analytics and real-time data processing
+- 🚀 Open to internship opportunities and collaborations
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=vaanikpandit2825&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=vaanikpandit2825&mode=dark&v=2026-11-11" width="100%" alt="Vaanik Pandit · Computer Science at SRM IST · DSA in C++ · Java · Kotlin · PHP · Flutter" />
+</picture>
+
 
 ### 📍 GLIMPSE
 
