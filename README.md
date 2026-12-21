@@ -27,7 +27,7 @@ I enjoy building practical applications, exploring different technologies and so
 - 🧩 Practising Data Structures and Algorithms in C++
 - 📱 Android and cross-platform application development
 - 💻 Exploring full-stack development using Java, PHP and JavaScript
-- 🤖 Interested in Artificial Intelligence and automation
+- 🤖 Interested in artificial intelligence and automation
 - 📊 Exploring data analytics and real-time data processing
 - 🚀 Open to internship opportunities and collaborations
 
@@ -113,31 +113,20 @@ A location-based safety application focused on real-time location sharing, geofe
 <h2>🧠 Data Structures & Algorithms</h2>
 
 <p>
-  <img src="https://img.shields.io/badge/Primary_Language-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="DSA in C++" />
-  <img src="https://img.shields.io/badge/Problem_Solving-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/DSA-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="DSA in C++" />
+  <a href="https://leetcode.com/u/vaanikpandit2825/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
 </p>
 
 I actively practise Data Structures and Algorithms in C++ to strengthen my problem-solving, logical thinking and algorithmic optimization skills.
 
-**Areas of practice:**
-
-- Arrays and Strings
-- Linked Lists
-- Stacks and Queues
-- Trees and Binary Search Trees
-- Graph Algorithms
-- Searching and Sorting
-- Recursion and Backtracking
-- Dynamic Programming
-- Greedy Algorithms
-- Heaps and Priority Queues
-- Time and Space Complexity
-
-<!-- EXPERIENCE -->
+<!-- PROFESSIONAL EXPERIENCE -->
 
 <h2>💼 Professional Experience</h2>
 
 ### Mobile App Developer Intern
+
 **October 2025 – January 2026**
 
 - Developed reusable components for 10+ production screens.
@@ -154,15 +143,28 @@ I actively practise Data Structures and Algorithms in C++ to strengthen my probl
   <img src="https://www.gitskins.com/api/section/pet-log?username=vaanikpandit2825&mode=dark&v=2026-11-11" width="100%" alt="My last 26 weeks of contributions, current streak and yearly activity" />
 </picture>
 
-<!-- CONNECT -->
+<!-- CONTACT AND SOCIAL LINKS -->
 
 <h2>🤝 Let's Connect</h2>
 
 <p>
+  <a href="https://www.linkedin.com/in/vaanik-pandit-224666332/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:vaanikpandit@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
   <a href="https://github.com/vaanikpandit2825">
-    <img src="https://img.shields.io/badge/GitHub-vaanikpandit2825-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://leetcode.com/u/vaanikpandit2825/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
 </p>
+
+<!-- FOOTER -->
+
+<hr />
 
 <p align="center">
   <i>Always learning. Always building. One commit at a time.</i>
