@@ -42,6 +42,12 @@
 </a>
 
 
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=vaanikpandit2825&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=vaanikpandit2825&mode=dark&v=2026-11-11" width="100%" alt="Vaanik Pandit · Computer Science at SRM IST · DSA in C++ · Java · Kotlin · PHP · Flutter" />
+</picture>
+
 <h2>👋 Hey, I'm Vaanik Pandit</h2>
 
 <p>
@@ -60,11 +66,6 @@ I enjoy building practical applications, exploring different technologies and so
 - 🤖 Interested in artificial intelligence and automation
 - 📊 Exploring data analytics and real-time data processing
 - 🚀 Open to internship opportunities and collaborations
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=vaanikpandit2825&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-about?username=vaanikpandit2825&mode=dark&v=2026-11-11" width="100%" alt="Vaanik Pandit · Computer Science at SRM IST · DSA in C++ · Java · Kotlin · PHP · Flutter" />
-</picture>
 
 
 ### 📍 GLIMPSE
